@@ -8,6 +8,6 @@ The wealthy family that owned the mansion kept a library of ancient books. One o
 ### Gameplay purpose
 The 2nd floor balcony that wraps around the room is broken. Shelves of books in the center of the room create a platforms for the player to get from one side of the balcony to the other.
 
-Some swarmers charge the player through the narrow corridors created by the book shelves.
+Some **swarmers **charge the player through the narrow corridors created by the book shelves.
 
-A heavy enemy enters on the opposite balcony when the player makes it on top of the book shelves.
+The **heavy enemy is introduced here** on the opposite balcony when the player makes it on top of the book shelves.
