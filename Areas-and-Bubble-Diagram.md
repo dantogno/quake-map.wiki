@@ -1,4 +1,6 @@
-Using my theme as a guide, I came up with seven areas for the player to explore in my map. Each area has its own narrative and gameplay purpose.
+Using my theme as a guide, I came up with seven areas for the player to explore in my map. Each area has its own narrative and gameplay purpose. I then created a bubble diagram to help conceptualize the basic flow and how the spaces could interconnect.
+
+![](https://github.com/dantogno/quake-map/blob/main/images/Example%20Bubble%20Diagram.png?raw=true)
 
 # Grand Foyer
 
