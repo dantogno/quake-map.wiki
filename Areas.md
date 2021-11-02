@@ -1,5 +1,13 @@
 Using my theme as a guide, I came up with seven areas for the player to explore in my map. Each area has its own narrative and gameplay purpose.
 
+# Grand Foyer
+
+### Narrative
+A large ornate door leads into the mansion from the front lawn and forested road outside. The entry foyer has a staircase in the back and doorways on either side, and a large chandelier.
+
+### Gameplay
+This is the starting area for the player, and is safe from enemies. The space should be large enough to give the player an opportunity to learn the basic game controls.
+
 # Ruined Library
 
 ### Narrative
