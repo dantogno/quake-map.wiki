@@ -1,4 +1,4 @@
-In order to practice working within constraints, I chose Quake enemies to fulfill these basic enemy archetypes.
+I chose Quake enemies to fulfill these basic enemy archetypes.
 
 # Swarmer
  A small, close-range enemy with low hit points. Good in swarms.
